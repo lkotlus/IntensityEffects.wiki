@@ -4,7 +4,7 @@ There are five things that must be configured before recording some beats: BPM, 
 
 ## BPM
 
-This is the only one of these that you should know already. If you don't, please learn how the effects engine/music works and come back. BPM, or Beats Per Minute, determine the frequency of beats during a song. This BPM value should be set to the overall BPM of the ***section*** of the song that you are working on. I specified that it is the section of the song due to the fact that many songs have parts played in half or double time, and some songs change BPM entirely.
+This is the only one of these that you should know already. If you don't, please learn how the effects engine/music works and come back. BPM, or Beats Per Minute, is the frequency of beats during a song. This BPM value should be set to the overall BPM of the ***section*** of the song that you are working on. I specified that it is the section of the song due to the fact that many songs have parts played in half or double time, and some songs change BPM entirely.
 
 ## Cycles
 
