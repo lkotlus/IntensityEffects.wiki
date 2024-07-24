@@ -24,17 +24,4 @@ Some beats are automatically (or manually) joined together into one beat. You ca
 
 ## Join
 
-Join is the most complicated editing option, as not all beats can be joined together. There is two criteria for joining beats: unique cycles and uniformity. The former is easy, you can only join beats that are on different cycles. The former is a bit more complicated. Consider the following scenario:
-
-<pre>-  -  bum1  -
--  -  bum1  -
--  -   -    -
--  -   -    -</pre>
-
-The two bum1 beats appear to be joinable on account of the fact that they are vertically aligned, but recall that a single effect requires a constant frequency, but these beats do not have a constant frequency. there are 0 cycles of space between the first and second, but there are 2 cycles between the second and first. Because of this, they cannot be joined together. A good test to visualize if beats are uniform is to double the cycles on a piece of paper, place where the beats are, and then see if a single sine wave could hit all of them. The paper would look like this:
-
-<pre>-  -  bum1  -  -  -  bum1  -  -  -  -  -  -  -  -  -  -  -  bum1  -  -  -  bum1  -  -  -   -   -  -  -   -   -</pre>
-
-It should be apparent that any wave with a constant oscillation is unfit for such roots 🤓.
-
-So anyways, whenever multiple beats are selected that are both on unique cycles and uniform, the join button will be available. Hit join, and they will snap together at their average positions.
+Join is the most complicated editing option, as not all beats can be joined together. There is two criteria for joining beats: unique cycles and uniformity. The former is easy, you can only join beats that are on different cycles. The former essentially just means that if you want to join beats together, there must be an even amount of space between each one.
